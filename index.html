@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - ScanLink</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            background-color: #607D8B;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .last-updated {
+            font-size: 0.9em;
+            opacity: 0.9;
+            font-style: italic;
+        }
+        
+        .content {
+            padding: 30px 20px;
+        }
+        
+        h2 {
+            color: #607D8B;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #607D8B;
+            padding-bottom: 5px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background-color: #FFF9C4;
+            padding: 15px;
+            border-left: 4px solid #FBC02D;
+            margin: 20px 0;
+        }
+        
+        .contact-box {
+            background-color: #E3F2FD;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        footer {
+            background-color: #455A64;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        
+        .lang-switch button {
+            background-color: #607D8B;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            margin-left: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        
+        .lang-switch button:hover {
+            background-color: #455A64;
+        }
+        
+        .lang-switch button.active {
+            background-color: #455A64;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 1.5em;
+            }
+            
+            h2 {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🔒 Politique de Confidentialité</h1>
+        <p class="last-updated">Dernière mise à jour: 22 Novembre 2024</p>
+    </header>
+    
+    <div class="container">
+        <div class="lang-switch">
+            <button onclick="setLanguage('fr')" id="btn-fr" class="active">Français</button>
+            <button onclick="setLanguage('en')" id="btn-en">English</button>
+        </div>
+        
+        <div class="content" id="content-fr">
+            <h2>📋 Introduction</h2>
+            <p>
+                ScanLink ("nous", "notre", "nos") s'engage à protéger votre vie privée. 
+                Cette politique explique comment nous collectons, utilisons et protégeons vos données personnelles 
+                lorsque vous utilisez notre application mobile ScanLink.
+            </p>
+            
+            <h2>📊 Données Collectées</h2>
+            <p>Lors de l'utilisation de ScanLink, nous collectons les informations suivantes:</p>
+            <ul>
+                <li><strong>Nom et prénom</strong></li>
+                <li><strong>Adresse email</strong></li>
+                <li><strong>Numéro de téléphone</strong></li>
+                <li><strong>Nom de l'entreprise</strong></li>
+                <li><strong>Photo de profil</strong></li>
+                <li><strong>Informations professionnelles</strong> (compétences, projets, biographie)</li>
+                <li><strong>Liens vers réseaux sociaux</strong></li>
+            </ul>
+            
+            <h2>🎯 Utilisation des Données</h2>
+            <p>Vos données sont utilisées pour:</p>
+            <ul>
+                <li>Fournir et maintenir notre Service</li>
+                <li>Vous permettre de partager votre profil professionnel via QR code</li>
+                <li>Gérer votre compte et vos préférences</li>
+                <li>Vous fournir un support client</li>
+                <li>Améliorer notre Service</li>
+                <li>Détecter et prévenir les problèmes techniques</li>
+            </ul>
+            
+            <h2>💾 Stockage des Données</h2>
+            <p>
+                Vos données sont stockées de manière sécurisée sur <strong>Firebase (Google Cloud)</strong>. 
+                Nous utilisons:
+            </p>
+            <ul>
+                <li><strong>Firebase Authentication</strong> pour gérer votre compte</li>
+                <li><strong>Cloud Firestore</strong> pour stocker vos informations de profil</li>
+                <li><strong>Firebase Storage</strong> pour stocker vos photos et images</li>
+            </ul>
+            <p>
+                Les données sont protégées conformément aux normes de sécurité de Google et 
+                chiffrées avec SSL/TLS pour toutes les communications.
+            </p>
+            
+            <h2>🤝 Partage des Données</h2>
+            <div class="highlight">
+                <strong>Important:</strong> Vos informations de profil sont partagées uniquement:
+                <ul>
+                    <li>Lorsque vous générez et partagez votre QR code</li>
+                    <li>Lorsque quelqu'un scanne votre QR code</li>
+                    <li>Avec votre consentement explicite</li>
+                </ul>
+                <strong>Nous ne vendons JAMAIS vos données à des tiers.</strong>
+            </div>
+            
+            <h2>🔒 Sécurité des Données</h2>
+            <p>Nous utilisons des mesures de sécurité avancées:</p>
+            <ul>
+                <li><strong>Chiffrement SSL/TLS</strong> pour toutes les communications</li>
+                <li><strong>Authentification sécurisée</strong> via Firebase</li>
+                <li><strong>Règles de sécurité Firestore</strong> pour protéger vos données</li>
+                <li><strong>Validation des permissions</strong> pour l'accès aux données</li>
+            </ul>
+            
+            <h2>✅ Vos Droits</h2>
+            <p>Vous avez le droit de:</p>
+            <ul>
+                <li><strong>Accéder</strong> à vos données personnelles à tout moment via votre profil</li>
+                <li><strong>Modifier</strong> vos informations dans les paramètres</li>
+                <li><strong>Supprimer</strong> votre compte et toutes vos données (Paramètres > Compte > Supprimer mon compte)</li>
+                <li><strong>Exporter</strong> vos données en nous contactant</li>
+            </ul>
+            
+            <h2>📱 Permissions de l'Application</h2>
+            <p><strong>Permissions requises:</strong></p>
+            <ul>
+                <li><strong>Caméra:</strong> Pour scanner les QR codes</li>
+                <li><strong>Contacts:</strong> Pour ajouter les contacts scannés à votre répertoire</li>
+                <li><strong>Stockage:</strong> Pour sauvegarder et partager les QR codes</li>
+                <li><strong>Internet:</strong> Pour synchroniser vos données avec Firebase</li>
+            </ul>
+            
+            <h2>🌍 Conformité RGPD</h2>
+            <p>
+                Si vous êtes un résident de l'Espace économique européen (EEE), vous disposez de droits 
+                supplémentaires en matière de protection des données conformément au RGPD.
+            </p>
+            
+            <h2>🗑️ Conservation et Suppression</h2>
+            <p>Lorsque vous supprimez votre compte:</p>
+            <ul>
+                <li>Vos données sont <strong>immédiatement supprimées</strong> de nos serveurs</li>
+                <li>Les sauvegardes sont supprimées dans les <strong>30 jours</strong></li>
+                <li>Les données anonymisées peuvent être conservées pour les statistiques</li>
+            </ul>
+            
+            <div class="contact-box">
+                <h2>📧 Contact</h2>
+                <p>Pour toute question concernant cette politique, contactez-nous:</p>
+                <ul>
+                    <li><strong>Email:</strong> support@scanlink.com</li>
+                    <li><strong>Application:</strong> Paramètres > Envoyer un feedback</li>
+                </ul>
+            </div>
+            
+            <h2>🔄 Modifications</h2>
+            <p>
+                Nous pouvons mettre à jour cette politique de temps en temps. 
+                Nous vous informerons de tout changement en publiant la nouvelle politique sur cette page 
+                et en mettant à jour la date de "dernière mise à jour".
+            </p>
+            
+            <div class="highlight">
+                <strong>En utilisant ScanLink, vous consentez à notre politique de confidentialité 
+                et acceptez ses conditions.</strong>
+            </div>
+        </div>
+        
+        <div class="content" id="content-en" style="display: none;">
+            <h2>📋 Introduction</h2>
+            <p>
+                ScanLink ("we", "our", "us") is committed to protecting your privacy. 
+                This policy explains how we collect, use, and protect your personal data 
+                when you use our ScanLink mobile application.
+            </p>
+            
+            <h2>📊 Data Collected</h2>
+            <p>When using ScanLink, we collect the following information:</p>
+            <ul>
+                <li><strong>First and last name</strong></li>
+                <li><strong>Email address</strong></li>
+                <li><strong>Phone number</strong></li>
+                <li><strong>Company name</strong></li>
+                <li><strong>Profile photo</strong></li>
+                <li><strong>Professional information</strong> (skills, projects, biography)</li>
+                <li><strong>Social media links</strong></li>
+            </ul>
+            
+            <h2>🎯 Data Usage</h2>
+            <p>Your data is used to:</p>
+            <ul>
+                <li>Provide and maintain our Service</li>
+                <li>Allow you to share your professional profile via QR code</li>
+                <li>Manage your account and preferences</li>
+                <li>Provide customer support</li>
+                <li>Improve our Service</li>
+                <li>Detect and prevent technical issues</li>
+            </ul>
+            
+            <h2>💾 Data Storage</h2>
+            <p>
+                Your data is securely stored on <strong>Firebase (Google Cloud)</strong>. 
+                We use:
+            </p>
+            <ul>
+                <li><strong>Firebase Authentication</strong> to manage your account</li>
+                <li><strong>Cloud Firestore</strong> to store your profile information</li>
+                <li><strong>Firebase Storage</strong> to store your photos and images</li>
+            </ul>
+            <p>
+                Data is protected according to Google's security standards and 
+                encrypted with SSL/TLS for all communications.
+            </p>
+            
+            <h2>🤝 Data Sharing</h2>
+            <div class="highlight">
+                <strong>Important:</strong> Your profile information is shared only:
+                <ul>
+                    <li>When you generate and share your QR code</li>
+                    <li>When someone scans your QR code</li>
+                    <li>With your explicit consent</li>
+                </ul>
+                <strong>We NEVER sell your data to third parties.</strong>
+            </div>
+            
+            <h2>🔒 Data Security</h2>
+            <p>We use advanced security measures:</p>
+            <ul>
+                <li><strong>SSL/TLS encryption</strong> for all communications</li>
+                <li><strong>Secure authentication</strong> via Firebase</li>
+                <li><strong>Firestore security rules</strong> to protect your data</li>
+                <li><strong>Permission validation</strong> for data access</li>
+            </ul>
+            
+            <h2>✅ Your Rights</h2>
+            <p>You have the right to:</p>
+            <ul>
+                <li><strong>Access</strong> your personal data at any time via your profile</li>
+                <li><strong>Modify</strong> your information in settings</li>
+                <li><strong>Delete</strong> your account and all your data (Settings > Account > Delete My Account)</li>
+                <li><strong>Export</strong> your data by contacting us</li>
+            </ul>
+            
+            <h2>📱 App Permissions</h2>
+            <p><strong>Required permissions:</strong></p>
+            <ul>
+                <li><strong>Camera:</strong> To scan QR codes</li>
+                <li><strong>Contacts:</strong> To add scanned contacts to your phone directory</li>
+                <li><strong>Storage:</strong> To save and share QR codes</li>
+                <li><strong>Internet:</strong> To sync your data with Firebase</li>
+            </ul>
+            
+            <h2>🌍 GDPR Compliance</h2>
+            <p>
+                If you are a resident of the European Economic Area (EEA), you have additional 
+                data protection rights under GDPR.
+            </p>
+            
+            <h2>🗑️ Data Retention and Deletion</h2>
+            <p>When you delete your account:</p>
+            <ul>
+                <li>Your data is <strong>immediately deleted</strong> from our servers</li>
+                <li>Backups are deleted within <strong>30 days</strong></li>
+                <li>Anonymized data may be retained for statistics</li>
+            </ul>
+            
+            <div class="contact-box">
+                <h2>📧 Contact</h2>
+                <p>For any questions regarding this policy, contact us:</p>
+                <ul>
+                    <li><strong>Email:</strong> support@scanlink.com</li>
+                    <li><strong>App:</strong> Settings > Send Feedback</li>
+                </ul>
+            </div>
+            
+            <h2>🔄 Changes</h2>
+            <p>
+                We may update this policy from time to time. 
+                We will notify you of any changes by posting the new policy on this page 
+                and updating the "last updated" date.
+            </p>
+            
+            <div class="highlight">
+                <strong>By using ScanLink, you consent to our privacy policy 
+                and accept its terms.</strong>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p><strong>ScanLink</strong> - Partagez vos contacts professionnels facilement</p>
+        <p>&copy; 2024 ScanLink. Tous droits réservés.</p>
+    </footer>
+    
+    <script>
+        function setLanguage(lang) {
+            const frContent = document.getElementById('content-fr');
+            const enContent = document.getElementById('content-en');
+            const frBtn = document.getElementById('btn-fr');
+            const enBtn = document.getElementById('btn-en');
+            
+            if (lang === 'fr') {
+                frContent.style.display = 'block';
+                enContent.style.display = 'none';
+                frBtn.classList.add('active');
+                enBtn.classList.remove('active');
+            } else {
+                frContent.style.display = 'none';
+                enContent.style.display = 'block';
+                frBtn.classList.remove('active');
+                enBtn.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
